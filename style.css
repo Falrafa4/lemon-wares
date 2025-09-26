@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --primary: #B00000;
+    --secondary: #FFFFFF;
+    --alternate: #000000;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--alternate);
+}
+
+p {
+    line-height: 32px;
+}
+
+.btn {
+    display: block;
+    padding: 12px 13px;
+    border-radius: 8px;
+    width: fit-content;
+    color: var(--secondary);
+    font-weight: normal;
+    transition: .3s;
+}
+
+.btn-primary {
+    border: 1px solid var(--primary);
+    background-color: var(--primary);
+}
+
+.btn-primary:hover {
+    border: 1px solid var(--primary);
+    background-color: transparent;
+    color: var(--primary);
+}
+
+.btn-secondary {
+    border: 1px solid var(--alternate);
+    background-color: var(--secondary);
+    color: var(--alternate);
+}
+
+.btn-secondary:hover {
+    border: 1px solid var(--alternate);
+    background-color: var(--alternate);
+    color: var(--secondary);
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 100px;
+    position: sticky;
+    top: 0;
+    background-color: var(--secondary);
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav .nav-right .icon, section.cta img {
+    width: 10%;
+}
+/* NAV END */
+
+/* HEADER/HERO */
+header.hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    margin: 30px 80px 150px 80px;
+}
+
+header .header-left {
+    width: 50%;
+}
+
+header .header-left h1 {
+    font-size: 60px;
+}
+
+header .header-left p {
+    color: #888;
+    margin: 30px 0;
+}
+
+header img {
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+header .btn-group {
+    display: flex;
+    gap: 18px;
+}
+/* HEADER/HERO END */
+
+/* SECTION WHY US */
+section {
+    margin: 80px 90px;
+}
+
+section h1 {
+    font-size: 50px;
+}
+
+section.why-us .why-top {
+    display: flex;
+    gap: 60px;
+    margin-bottom: 70px;
+}
+
+section.why-us .why-top .desc {
+    width: 100%;
+}
+
+section.why-us .why-top .partner img {
+    width: 120px;
+    margin-left: 80px;
+}
+
+section.why-us .why-down {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    margin: 100px 0;
+}
+
+section.why-us .why-down .card h3 {
+    margin: 10px 0
+}
+
+section.why-us .why-down .card p {
+    font-size: 14px;
+    line-height: 28px !important;
+}
+/* SECTION WHY US END */
+
+/* SECTION CONNECT */
+section.connect {
+    display: flex;
+    gap: 250px;
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+
+section.connect .connect-right img {
+    margin-left: 50px;
+}
+/* SECTION CONNECT END */
+
+/* SECTION CTA */
+section.cta {
+    background-color: #f7fafe;
+    border-radius: 40px;
+    padding: 80px 90px;
+    margin: 90px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+section.cta h1 {
+    width: 70%;
+    text-align: center;
+    font-weight: 600;
+}
+
+section.cta .btn {
+    display: flex;
+    gap: 10px;
+}
+/* SECTION CTA END */
+
+/* FOOTER */
+footer {
+    background-color: var(--primary);
+    color: var(--secondary);
+    font-weight: 300;
+    padding: 70px 100px;
+}
+
+footer a {
+    color: var(--secondary);
+    font-weight: 300;
+}
+
+footer .footer-top {
+    display: flex;
+    gap: 100px;
+}
+
+footer .footer-top .footer-desc {
+    width: 30%;
+}
+
+footer .footer-top .footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+footer .footer-bottom {
+    margin-top: 100px;
+}
+/* FOOTER END */
